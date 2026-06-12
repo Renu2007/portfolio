@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renuka M | B.Tech AIML E-Portfolio</title>
+  
+  <!-- Meta tags for SEO -->
+  <meta name="description" content="E-Portfolio of Renuka M, a B.Tech Artificial Intelligence and Machine Learning (AIML) student and aspiring AI Engineer. Check out my skills, projects, and certifications." />
+  <meta name="keywords" content="Renuka M, AIML, B.Tech, Portfolio, Artificial Intelligence, Machine Learning, Python, Web Developer, AI Student" />
+  <meta name="author" content="Renuka M" />
+
+  <!-- Google Fonts: Outfit for Tech Headings, Plus Jakarta Sans for Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+  <!-- Background Decorative Orbs -->
+  <div class="decor-orb orb-1"></div>
+  <div class="decor-orb orb-2"></div>
+  <div class="decor-orb orb-3"></div>
+
+  <!-- Header & Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-brain-circuit logo-icon"></i>
+        <span>Renuka<span class="highlight">.M</span></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#topics" class="nav-link">AI Topics</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="nav-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="mobile-toggle" class="nav-btn mobile-toggle-btn" aria-label="Open Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Home / Hero Section -->
+  <section id="home" class="hero-section">
+    <!-- Interactive Neural Network Particles Canvas -->
+    <canvas id="canvas-particles"></canvas>
+    
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge-container">
+          <span class="hero-badge"><i class="fa-solid fa-atom pulse-icon"></i> Future AI Engineer</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I am <span class="highlight-text animate-gradient">Renuka M</span>
+        </h1>
+        <h2 class="hero-subtitle">
+          B.Tech student in <span class="typing-text" id="typing-target"></span>
+        </h2>
+        <p class="hero-description">
+          Aspiring Artificial Intelligence and Machine Learning Engineer. Passionate about building intelligent systems, training cognitive neural networks, and developing software that tackles real-world challenges.
+        </p>
+        
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">
+            Let's Chat <i class="fa-solid fa-paper-plane"></i>
+          </a>
+          <!-- Resume placeholder button -->
+          <a href="#" class="btn btn-secondary" id="resume-download-btn">
+            Download Resume <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com" target="_blank" class="social-icon-link" aria-label="GitHub Profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-icon-link" aria-label="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:renunatekar2007@gmail.com" class="social-icon-link" aria-label="Email Address">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="ai-brain-container">
+          <div class="tech-circle outer"></div>
+          <div class="tech-circle middle"></div>
+          <div class="tech-circle inner"></div>
+          <div class="brain-glow">
+            <i class="fa-solid fa-microchip core-chip"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <a href="#about" class="scroll-down" aria-label="Scroll Down">
+      <span class="mouse">
+        <span class="wheel"></span>
+      </span>
+      <span class="arrow-down"></span>
+    </a>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about-section sec-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Biography</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text-container">
+          <p class="about-lead">
+            I am a B.Tech Artificial Intelligence and Machine Learning student. I am passionate about learning new technologies in AI, Machine Learning, and software development. My goal is to become an AI Engineer and work on intelligent systems that solve real-world problems.
+          </p>
+          
+          <div class="about-cards-grid">
+            <div class="about-card card-hover-effect">
+              <div class="card-icon-wrapper blue-bg">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3 class="card-title">Education</h3>
+              <p class="card-desc">B.Tech in Artificial Intelligence and Machine Learning (AIML)</p>
+              <span class="card-sub">Undergraduate Program</span>
+            </div>
+
+            <div class="about-card card-hover-effect">
+              <div class="card-icon-wrapper indigo-bg">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <h3 class="card-title">Career Goal</h3>
+              <p class="card-desc">To become an AI Engineer / Machine Learning Engineer and work in a top tech company.</p>
+              <span class="card-sub">Core Objective</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-highlight-box">
+          <div class="highlight-inner">
+            <h3>Academic Milestones</h3>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-info">
+                <h4>B.Tech in AIML</h4>
+                <p>Focusing on foundational intelligence topics, statistics, system engineering, and core coding.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-info">
+                <h4>AI Foundations Journey</h4>
+                <p>Explored foundational ML pipelines, LLMs, prompting frameworks, and AI ethics rules.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-info">
+                <h4>Hands-on Certification</h4>
+                <p>Completed IBM Python for Data Science and AI coursework to build strong coding roots.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Foundation Topics Learned Section -->
+  <section id="topics" class="topics-section sec-padding alternate-bg">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Knowledge Base</span>
+        <h2 class="section-title">AI Foundation Topics Learned</h2>
+        <div class="title-underline"></div>
+        <p class="section-intro-text">
+          During my coursework, I have built a robust knowledge base across these core AI disciplines. Click any card to explore the details.
+        </p>
+      </div>
+
+      <div class="topics-grid">
+        <!-- Topic 1 -->
+        <div class="topic-card card-hover-effect" data-topic="ai">
+          <div class="topic-icon">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3>Artificial Intelligence</h3>
+          <p>Mimicking human cognitive processes in computers, automated reasoning, and heuristics...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 2 -->
+        <div class="topic-card card-hover-effect" data-topic="ml">
+          <div class="topic-icon">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h3>Machine Learning</h3>
+          <p>Supervised and unsupervised models learning from patterns in data to predict outcomes...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 3 -->
+        <div class="topic-card card-hover-effect" data-topic="dl">
+          <div class="topic-icon">
+            <i class="fa-solid fa-network-wired"></i>
+          </div>
+          <h3>Deep Learning</h3>
+          <p>Multi-layered neural architectures capable of extracting complex representations from data...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 4 -->
+        <div class="topic-card card-hover-effect" data-topic="nn">
+          <div class="topic-icon">
+            <i class="fa-solid fa-circle-nodes"></i>
+          </div>
+          <h3>Neural Networks</h3>
+          <p>Artificial perceptrons, custom activation functions, weights optimization, and backpropagation...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 5 -->
+        <div class="topic-card card-hover-effect" data-topic="transformers">
+          <div class="topic-icon">
+            <i class="fa-solid fa-shuffle"></i>
+          </div>
+          <h3>Transformers</h3>
+          <p>Attention models, parallelized sequences processing, and context scaling for sequence-to-sequence modeling...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 6 -->
+        <div class="topic-card card-hover-effect" data-topic="llms">
+          <div class="topic-icon">
+            <i class="fa-solid fa-comments-dollar"></i>
+          </div>
+          <h3>Large Language Models (LLMs)</h3>
+          <p>Autoregressive generative language models trained on massive corpuses to predict subsequent tokens...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 7 -->
+        <div class="topic-card card-hover-effect" data-topic="prompt">
+          <div class="topic-icon">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>Prompt Engineering</h3>
+          <p>Optimizing prompt context, utilizing reasoning paths, and structuring instruction signals for models...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 8 -->
+        <div class="topic-card card-hover-effect" data-topic="rag">
+          <div class="topic-icon">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+          </div>
+          <h3>Retrieval Augmented Generation (RAG)</h3>
+          <p>Grounding generative LLMs with external files databases via semantic similarity retrieval...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+
+        <!-- Topic 9 -->
+        <div class="topic-card card-hover-effect" data-topic="ethics">
+          <div class="topic-icon">
+            <i class="fa-solid fa-scale-balanced"></i>
+          </div>
+          <h3>AI Ethics</h3>
+          <p>Promoting algorithmic transparency, mitigating model bias, enforcing data safety and user consent...</p>
+          <div class="card-action-link">
+            <span>Read Details</span> <i class="fa-solid fa-arrow-right-long"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section sec-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Expertise</span>
+        <h2 class="section-title">My Skills</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box python-color"><i class="fa-brands fa-python"></i></span>
+            <div class="skill-title-group">
+              <h3>Python</h3>
+              <span class="skill-badge">Beginner Level</span>
+            </div>
+          </div>
+          <p class="skill-description">Core syntax, data types, lists, dictionaries, loop structures, and working with foundational libraries like NumPy.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>55%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 55%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box c-color"><i class="fa-solid fa-code"></i></span>
+            <div class="skill-title-group">
+              <h3>C Programming</h3>
+              <span class="skill-badge">Foundational</span>
+            </div>
+          </div>
+          <p class="skill-description">Logical building, variables, conditional systems, functions, structures, pointers, and memory manipulation.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>70%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 70%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box git-color"><i class="fa-brands fa-github"></i></span>
+            <div class="skill-title-group">
+              <h3>Git & GitHub</h3>
+              <span class="skill-badge">Basic Knowledge</span>
+            </div>
+          </div>
+          <p class="skill-description">Local repository initialization, staging files, commit operations, branching, and pushing code to GitHub repos.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>60%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 60%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box problem-color"><i class="fa-solid fa-lightbulb"></i></span>
+            <div class="skill-title-group">
+              <h3>Problem Solving</h3>
+              <span class="skill-badge">Intermediate</span>
+            </div>
+          </div>
+          <p class="skill-description">Breaking complex issues down into algorithmic patterns, flowcharts, and clear step-by-step logic scripts.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>75%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box comms-color"><i class="fa-solid fa-people-group"></i></span>
+            <div class="skill-title-group">
+              <h3>Communication</h3>
+              <span class="skill-badge">Advanced</span>
+            </div>
+          </div>
+          <p class="skill-description">Explaining complex concepts to team members, preparing technical documentation, and presentation of slides.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>85%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-card">
+          <div class="skill-card-header">
+            <span class="skill-icon-box aiml-color"><i class="fa-solid fa-server"></i></span>
+            <div class="skill-title-group">
+              <h3>AI & ML Concepts</h3>
+              <span class="skill-badge">Undergraduate</span>
+            </div>
+          </div>
+          <p class="skill-description">Theoretical understanding of data flow, neuron architectures, cost parameters, and model verification standards.</p>
+          <div class="skill-progress-wrapper">
+            <div class="progress-bar-label">
+              <span>Proficiency</span>
+              <span>65%</span>
+            </div>
+            <div class="progress-bar-outer">
+              <div class="progress-bar-inner" style="width: 65%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section sec-padding alternate-bg">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Portfolio</span>
+        <h2 class="section-title">My Projects</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <!-- Projects Navigation Filter -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="python">Python Programs</button>
+        <button class="filter-btn" data-filter="ai-ml">AI & Prompting</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Python mini programs -->
+        <div class="project-card card-hover-effect" data-category="python">
+          <div class="project-img-placeholder blue-gradient-bg">
+            <i class="fa-solid fa-terminal proj-placeholder-icon"></i>
+            <span class="project-tag">Python Mini Programs</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="proj-badge">Beginner Level</span>
+              <span class="proj-tech"><i class="fa-brands fa-python"></i> Python</span>
+            </div>
+            <h3>Python Utility Programs</h3>
+            <p class="project-text">
+              A comprehensive set of micro programs, CLI calculators, automated folder sorters, and mini game terminals built to solidfy Python syntax understanding.
+            </p>
+            <div class="project-spec-details">
+              <strong>Key Highlights:</strong>
+              <ul>
+                <li>CLI games & calculators with error checking</li>
+                <li>Simple file directory sorter using OS library</li>
+                <li>Object-Oriented structure exercises</li>
+              </ul>
+            </div>
+            <div class="project-footer-links">
+              <a href="https://github.com" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Repository Placeholder</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Prompt engineering assignments -->
+        <div class="project-card card-hover-effect" data-category="ai-ml">
+          <div class="project-img-placeholder purple-gradient-bg">
+            <i class="fa-solid fa-comment-dots proj-placeholder-icon"></i>
+            <span class="project-tag">Prompt Engineering Practice</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="proj-badge">AI Foundations</span>
+              <span class="proj-tech"><i class="fa-solid fa-wand-magic-sparkles"></i> Prompting</span>
+            </div>
+            <h3>Prompt Engineering Assignments</h3>
+            <p class="project-text">
+              Lab exercises investigating performance optimizations of LLMs through specific instructional styling.
+            </p>
+            <div class="project-spec-details">
+              <strong>Techniques Tested:</strong>
+              <ul>
+                <li>Zero-Shot & Few-Shot Context Injections</li>
+                <li>Chain-of-Thought (CoT) math reasoning</li>
+                <li>Role Prompting for software code creation</li>
+              </ul>
+            </div>
+            <div class="project-footer-links">
+              <a href="https://github.com" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Assignments Hub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Academic AI/ML projects -->
+        <div class="project-card card-hover-effect" data-category="ai-ml">
+          <div class="project-img-placeholder teal-gradient-bg">
+            <i class="fa-solid fa-chart-line proj-placeholder-icon"></i>
+            <span class="project-tag">Small Academic Projects</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="proj-badge">Academic ML</span>
+              <span class="proj-tech"><i class="fa-solid fa-diagram-project"></i> Scikit-Learn</span>
+            </div>
+            <h3>Small Academic AI/ML Projects</h3>
+            <p class="project-text">
+              Basic predictive pipelines trained on standard academic databases to forecast numeric outputs and class categories.
+            </p>
+            <div class="project-spec-details">
+              <strong>Key Parameters:</strong>
+              <ul>
+                <li>Linear Regression for real estate values</li>
+                <li>Decision Tree classifier for flower datasets</li>
+                <li>Performance metrics (R2 and Classification reports)</li>
+              </ul>
+            </div>
+            <div class="project-footer-links">
+              <a href="https://github.com" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> Academic Codebase</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="certifications-section sec-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="certifications-wrapper">
+        <div class="cert-card card-hover-effect">
+          <div class="cert-card-visual">
+            <div class="cert-badge">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="cert-mock-badge">
+              <i class="fa-brands fa-python cert-badge-python"></i>
+              <span>IBM</span>
+            </div>
+          </div>
+          <div class="cert-card-content">
+            <span class="cert-issuer">IBM / Coursera Partner</span>
+            <h3>Python for Data Science, AI & Development</h3>
+            <p class="cert-desc">
+              Completed comprehensive training in Python programming including data structures, file loading, object-oriented parameters, and introductory modules for data analysis libraries (Pandas and NumPy).
+            </p>
+            <div class="cert-meta-info">
+              <span class="cert-tag-meta"><i class="fa-solid fa-calendar-days"></i> Completed</span>
+              <span class="cert-tag-meta"><i class="fa-solid fa-shield-halved"></i> Verified Credential</span>
+            </div>
+            <div class="cert-actions">
+              <button class="btn btn-secondary btn-sm" id="view-cert-mockup">
+                View Certificate <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section sec-padding alternate-bg">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="sub-title">Get In Touch</span>
+        <h2 class="section-title">Let's Chat</h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <h3>Contact Details</h3>
+          <p>Feel free to reach out to connect for projects, internship positions, or academic discussions.</p>
+          
+          <div class="contact-methods">
+            <a href="mailto:renunatekar2007@gmail.com" class="contact-method-card card-hover-effect">
+              <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="method-details">
+                <span>Email Address</span>
+                <strong>renunatekar2007@gmail.com</strong>
+              </div>
+            </a>
+
+            <div class="contact-method-card card-hover-effect">
+              <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="method-details">
+                <span>Location</span>
+                <strong>India</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials-card">
+            <h4>Professional Profiles</h4>
+            <div class="socials-horizontal">
+              <a href="https://github.com" target="_blank" class="social-circle github" aria-label="GitHub Account">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" class="social-circle linkedin" aria-label="LinkedIn Account">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:renunatekar2007@gmail.com" class="social-circle email" aria-label="Send Mail">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <form id="portfolio-contact-form" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="form-name" placeholder="Renuka M" required />
+                </div>
+                <span class="error-message">Name is required.</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-envelope"></i>
+                  <input type="email" id="form-email" placeholder="renunatekar2007@gmail.com" required />
+                </div>
+                <span class="error-message">Provide a valid email.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-pen-fancy"></i>
+                <input type="text" id="form-subject" placeholder="Academic / Job Opportunity" required />
+              </div>
+              <span class="error-message">Subject is required.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fa-solid fa-comment-dots"></i>
+                <textarea id="form-message" rows="5" placeholder="Hi Renuka, I saw your AIML portfolio..." required></textarea>
+              </div>
+              <span class="error-message">Message cannot be empty.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+          
+          <div class="form-success-alert" id="form-success-alert">
+            <i class="fa-solid fa-circle-check success-icon"></i>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. I will get back to you as soon as possible!</p>
+            <button class="btn btn-secondary btn-sm" id="reset-form-btn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="portfolio-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <i class="fa-solid fa-brain-circuit footer-logo-icon"></i>
+        <span>Renuka M</span>
+      </div>
+      <p class="footer-desc">B.Tech Student in Artificial Intelligence & Machine Learning</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#topics">AI Topics</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Renuka M. All Rights Reserved. Built with passion for AIML.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Popups / Lightbox Modals -->
+  
+  <!-- AI Topics Detail Modal -->
+  <div class="modal-overlay" id="topic-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="topic-modal-close" aria-label="Close Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-header-icon" id="modal-icon-box">
+        <i class="fa-solid fa-brain"></i>
+      </div>
+      <h3 class="modal-title" id="modal-topic-title">Topic Title</h3>
+      <div class="modal-body">
+        <p class="modal-main-desc" id="modal-topic-desc">Topic description goes here...</p>
+        
+        <div class="modal-extra-bullets">
+          <h4>Key Areas Covered:</h4>
+          <ul id="modal-topic-bullets">
+            <li>Subtopic point A</li>
+            <li>Subtopic point B</li>
+            <li>Subtopic point C</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certification Mockup Lightbox Modal -->
+  <div class="modal-overlay" id="cert-modal">
+    <div class="modal-container cert-modal-container">
+      <button class="modal-close" id="cert-modal-close" aria-label="Close Lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <!-- Virtual Certificate Mockup Design -->
+      <div class="certificate-mockup">
+        <div class="cert-border-outer">
+          <div class="cert-border-inner">
+            <div class="cert-header">
+              <i class="fa-solid fa-award cert-gold-seal"></i>
+              <div class="cert-header-logos">
+                <span class="cert-logo-ibm">IBM</span>
+                <span class="cert-logo-coursera">coursera</span>
+              </div>
+            </div>
+            
+            <div class="cert-body">
+              <span class="cert-title-header">COURSE CERTIFICATE</span>
+              <p class="cert-recipient-intro">This is to verify that</p>
+              <h2 class="cert-recipient-name">Renuka M</h2>
+              <p class="cert-accomplishment">has successfully completed the online, non-credit course</p>
+              <h3 class="cert-course-name">Python for Data Science, AI & Development</h3>
+              <p class="cert-course-details">An online course authorized by IBM and offered through Coursera.</p>
+            </div>
+            
+            <div class="cert-footer">
+              <div class="cert-signature-block">
+                <span class="signature-line"></span>
+                <span class="signer-name">Leon Katsnelson</span>
+                <span class="signer-title">Director, Developer Skills Network, IBM</span>
+              </div>
+              <div class="cert-verification">
+                <span class="cert-date">June 2026</span>
+                <span class="cert-verify-id">Verify: coursera.org/verify/IBM-PYTHON-RENUKA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="cert-modal-footer">
+        <p>This is a virtual representation of the IBM Python Course Completion Certificate.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Script Link -->
+  <script src="script.js"></script>
+</body>
+</html>
